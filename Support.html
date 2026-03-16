@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S-wipe Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --accent: #dd6d4d;
+      --line: #e7ddd2;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(221, 109, 77, 0.18), transparent 28%),
+        linear-gradient(180deg, #faf7f1 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 18px 56px;
+    }
+
+    .hero,
+    section {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 14px 38px rgba(31, 41, 55, 0.06);
+    }
+
+    h1, h2 {
+      margin: 0 0 12px;
+      line-height: 1.15;
+    }
+
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.15rem; }
+
+    p, li {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(221, 109, 77, 0.12);
+      color: #7d351f;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .contact-card {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-row {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(244, 241, 234, 0.55);
+    }
+
+    .contact-label {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #7d351f;
+    }
+
+    a {
+      color: #9f4427;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <div class="eyebrow">S-wipe Support</div>
+      <h1>Need help with S-wipe?</h1>
+      <p>
+        Use the contact details below for bug reports, support requests, feedback, and feature suggestions.
+      </p>
+    </div>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="contact-card">
+        <div class="contact-row">
+          <span class="contact-label">Support Email</span>
+          <a href="mailto:furkanokurer55@gmail.com">furkanokurer55@gmail.com</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Support Hours</span>
+          Monday to Friday, 09:00 - 18:00 (Europe/Istanbul)
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Typical Response Time</span>
+          We usually respond within 2 business days.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>What to include in your message</h2>
+      <ul>
+        <li>Your device model and iOS version.</li>
+        <li>A short description of the issue.</li>
+        <li>The steps that caused the problem.</li>
+        <li>Screenshots if the issue is visual.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Common topics</h2>
+      <ul>
+        <li>Photo library permission issues.</li>
+        <li>Favorite, share, or delete actions not behaving as expected.</li>
+        <li>Questions about filtering, search, or resume progress.</li>
+        <li>App Store purchase, release, or account-related feedback.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>
+        For privacy-related questions, refer to the S-wipe Privacy Policy or contact support using the email listed above.
+      </p>
+    </section>
+
+  </main>
+</body>
+</html>
